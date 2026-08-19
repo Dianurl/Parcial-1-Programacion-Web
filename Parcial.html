@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Parcial #1 </title>
+        <link rel="stylesheet" href="Parcial.css">
+    </head>
+    <body>
+        <FORMS>
+            <h1> Registro de empleados </h1>
+            <form id="Formulario">
+                <label> Nombre y Apellido: </label>
+                <input type="text" id="nombre" maxlength="10">
+                <br>
+                <br>
+
+                <label> Fecha de Nacimiento: </label>
+                <input type="date" id="fecha" max="2008-01-01">
+                <br>
+                <br>
+
+                <label> NIT: </label>
+                <input type="text" id="nit" maxlength="8" minlength="8" inputmode="numeric">
+                <br>
+                <br>
+
+                <div id="errores"></div>
+                <button type="submit"> Registrar </button>
+
+            </form>
+
+            <h2> Lista de empleados: </h2>
+            <div id="listaEmpleados"></div>
+        </FORMS>
+
+        <script src="Parcial.js"></script>
+    </body>
+</html>
